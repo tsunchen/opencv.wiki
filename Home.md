@@ -1,7 +1,8 @@
 Welcome to the opencv wiki!
 
-
-
+[2017-06-29]:
+opencv 与 python的整合之探究 on 20170628
+目的图像实现自动比对，脱离C++的编译。。。
 
 [2017-06-27]:
 opencv-python
